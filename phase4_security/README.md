@@ -176,7 +176,24 @@ Normal traffic first: **0 alerts** and 0.0% single-second alarms in 66 relay-sec
 
 Even the hits on the fixed endpoint got nothing back, thanks to the tickets. Against the hopping relay, a blind scanner at this rate would expect one packet to land roughly every **290,000 seconds (about 3.4 days)** of non-stop probing (3,000/s × 3 live endpoints ÷ 2.6 billion). Even that packet is dropped by the ticket check, and the scanner can't tell it landed. With a real IPv6 /64 the same sum gives about 2.6 trillion years.
 
-### Results on the real laptop (Windows 11 + WSL, i5-8350U, 8 GB, final run, 452 s)
+### Repeated runs on the real laptop (5 runs per setting)
+
+A single run can mislead on a busy laptop, so the whole lab was run 5 times with the 2-second endpoint window and 5 times with a 4-second window (`--grace 4`). Every run is in `mtd_lab/results/runs/` (2 s; `run_1` overlapped another test by mistake and is left out, `run_6` replaces it) and `mtd_lab/results/runs_grace4/` (4 s). Means and standard deviations are in `mtd_lab/results/summary_5_runs.json`.
+
+| Test | 2-second window | 4-second window |
+|---|---|---|
+| Voice lost, hopping every 1 s | 7.6% ± 6.9% (0% to 15.2%) | 0.07% ± 0.16% (0% to 0.36%) |
+| Voice lost, hopping every 0.5 s | 7.7% ± 7.2% (0% to 15.2%) | 0% in all runs |
+| Longest WSL freeze seen | up to 3.4 s | up to 3.3 s |
+| Talk vs silence guessed, cover on | 55% | 55% |
+| Floods, replay, forgery: attack seconds flagged | 100% | 96% to 100% |
+| Rogue relay removed after | 3.5 s on average | 3.5 s on average |
+| Alerts outside an attack (10 attack runs per setting) | 3 | 0 |
+| Blind-scan hits on the hopping relay | 0 | 0 |
+
+The single "final run" below lost only 0.25% with the 2-second window; the repeated runs show that was luck. Freezes longer than the window cause the loss, and the 4-second window covers them. The cost is about 9 live endpoints per relay instead of 5. To repeat: `4B_repeat_5_runs.bat` (2 s) and `4B_grace4_5_runs.bat` (4 s).
+
+### Results on the real laptop (Windows 11 + WSL, i5-8350U, 8 GB, first final run, 452 s)
 
 | Test | Result |
 |---|---|

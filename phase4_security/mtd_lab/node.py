@@ -68,6 +68,7 @@ class Node:
     async def maintain(self):
         loop = asyncio.get_running_loop()
         grace = self.cfg.get("grace", 2.0)
+        Link.TICKET_GRACE = max(2, int(-(-grace // 1)))   # tickets valid over the same window
         expected = time.time()
         while self.running:
             now = time.time()

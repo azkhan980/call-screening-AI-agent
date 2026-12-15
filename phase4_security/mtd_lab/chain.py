@@ -14,6 +14,8 @@ import mtdlib
 from mtdlib import new_link_material, usable_ports
 from node import run_node
 
+GRACE = 2.0   # seconds a relay keeps endpoints open before/after their slot (set by --grace)
+
 ORDER = ["phone", "r1", "r2", "r3", "home"]
 
 
@@ -51,7 +53,7 @@ class Chain:
         pub = self.public[logical]
         return {
             "name": pub["name"], "role": role, "block": pub["block"], "hop_secret": pub["hop_secret"],
-            "hop_interval": self.hop, "rekey_interval": self.rekey,
+            "hop_interval": self.hop, "rekey_interval": self.rekey, "grace": GRACE,
             "neighbors": {"up": self.public[up] if up else None, "down": self.public[down] if down else None},
             "links": {"up": self.link_mat[(up, logical)] if up else None,
                       "down": self.link_mat[(logical, down)] if down else None},

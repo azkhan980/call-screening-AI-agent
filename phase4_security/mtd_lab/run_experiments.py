@@ -25,6 +25,7 @@ import numpy as np
 
 from attacker import run_attacker
 from chain import Chain, summarize
+import chain as chain_mod
 from detector import FEATURES, REASON, TailModel, relay_features
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -285,7 +286,8 @@ def e4(dur, rate):
         hits = sum(m["bad_ticket"] for m in c.metrics if m["node"] == "r1")
         space = len(c.ports) if static else 65535 * len(c.ports)
         res[label] = {"probes_sent": sent, "probes_that_reached_relay": hits,
-                      "endpoint_space": space, "expected_hits": round(sent * (5 if hop else 1) / space, 6)}
+                      "endpoint_space": space, "live_endpoints": (int(2 * chain_mod.GRACE / hop) + 1) if hop else 1,
+                      "expected_hits": round(sent * ((int(2 * chain_mod.GRACE / hop) + 1) if hop else 1) / space, 6)}
         log(f"  {label:<30} {res[label]}")
     RESULTS["E4_scanning"] = res
 
@@ -293,7 +295,15 @@ def e4(dur, rate):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--quick", action="store_true")
+    ap.add_argument("--grace", type=float, default=2.0, help="seconds endpoints stay open before/after their slot")
+    ap.add_argument("--out", default=None, help="folder for this run's results (default: results)")
     a = ap.parse_args()
+    global OUT
+    chain_mod.GRACE = a.grace
+    RESULTS["grace_window_s"] = a.grace
+    if a.out:
+        OUT = a.out if os.path.isabs(a.out) else os.path.join(HERE, a.out)
+        os.makedirs(OUT, exist_ok=True)
     d1, d2, d3, d4 = (12, 20, 22, 10) if a.quick else (25, 30, 28, 20)
     t0 = time.time()
     normal = e1(d1)

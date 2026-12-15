@@ -1,0 +1,926 @@
+{
+ "g2": {
+  "no hopping": {
+   "loss_pct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rtt_mean_ms": [
+    106.83,
+    8.98,
+    99.04,
+    120.96
+   ],
+   "rtt_p95_ms": [
+    127.66,
+    37.15,
+    108.71,
+    194.06
+   ],
+   "jitter_ms": [
+    67.17,
+    52.44,
+    10.21,
+    114.59
+   ],
+   "worst_freeze_ms": [
+    1510.4,
+    1388.78,
+    3,
+    2738
+   ]
+  },
+  "every 10 s": {
+   "loss_pct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rtt_mean_ms": [
+    105.69,
+    7.62,
+    95.82,
+    112.29
+   ],
+   "rtt_p95_ms": [
+    112.65,
+    3.52,
+    107.83,
+    117.77
+   ],
+   "jitter_ms": [
+    70.2,
+    54.37,
+    10.48,
+    119.96
+   ],
+   "worst_freeze_ms": [
+    1569.6,
+    1443.71,
+    2,
+    2880
+   ]
+  },
+  "every 1 s": {
+   "loss_pct": [
+    7.59,
+    6.92,
+    0.0,
+    15.2
+   ],
+   "rtt_mean_ms": [
+    102.61,
+    5.28,
+    98.84,
+    111.04
+   ],
+   "rtt_p95_ms": [
+    112.62,
+    1.56,
+    111.39,
+    115.28
+   ],
+   "jitter_ms": [
+    26.62,
+    25.46,
+    10.03,
+    69.6
+   ],
+   "worst_freeze_ms": [
+    2602.4,
+    427.96,
+    2271,
+    3339
+   ]
+  },
+  "every 0.5 s": {
+   "loss_pct": [
+    7.68,
+    7.2,
+    0.0,
+    15.2
+   ],
+   "rtt_mean_ms": [
+    99.3,
+    1.86,
+    97.17,
+    102.3
+   ],
+   "rtt_p95_ms": [
+    111.34,
+    1.19,
+    109.3,
+    112.1
+   ],
+   "jitter_ms": [
+    39.27,
+    63.65,
+    10.08,
+    153.12
+   ],
+   "worst_freeze_ms": [
+    1691.8,
+    1581.71,
+    4,
+    3356
+   ]
+  },
+  "E2": {
+   "cover OFF": [
+    0.97,
+    0.03,
+    0.93,
+    1.0
+   ],
+   "cover ON": [
+    0.55,
+    0.04,
+    0.52,
+    0.61
+   ]
+  },
+  "E2rates": {
+   "cover OFF": {
+    "packets_per_s_talking": [
+     52.38,
+     6.03,
+     43.4,
+     58.8
+    ],
+    "packets_per_s_silent": [
+     0.24,
+     0.05,
+     0.2,
+     0.3
+    ]
+   },
+   "cover ON": {
+    "packets_per_s_talking": [
+     48.7,
+     2.02,
+     45.4,
+     50.0
+    ],
+    "packets_per_s_silent": [
+     50.4,
+     2.91,
+     46.9,
+     55.0
+    ]
+   }
+  },
+  "E3": {
+   "flood_stale": {
+    "attack_seconds_detected_pct": [
+     100.0,
+     0.0,
+     100.0,
+     100.0
+    ],
+    "alerts_outside_attack": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "alarms_outside_attack_pct": [
+     5.66,
+     0.44,
+     5.0,
+     6.2
+    ],
+    "call_loss_pct": [
+     3.58,
+     4.76,
+     0.0,
+     8.92
+    ],
+    "first_detection_after_s": [
+     0.2,
+     0.45,
+     0,
+     1
+    ],
+    "packets": [
+     26977.6,
+     5.41,
+     26969,
+     26982
+    ]
+   },
+   "flood_follow": {
+    "attack_seconds_detected_pct": [
+     100.0,
+     0.0,
+     100.0,
+     100.0
+    ],
+    "alerts_outside_attack": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "alarms_outside_attack_pct": [
+     9.9,
+     6.53,
+     0.0,
+     18.2
+    ],
+    "call_loss_pct": [
+     1.88,
+     1.34,
+     0.25,
+     3.76
+    ],
+    "first_detection_after_s": [
+     0.2,
+     0.45,
+     0,
+     1
+    ],
+    "packets": [
+     26979,
+     2.45,
+     26976,
+     26982
+    ]
+   },
+   "replay": {
+    "attack_seconds_detected_pct": [
+     100.0,
+     0.0,
+     100.0,
+     100.0
+    ],
+    "alerts_outside_attack": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "alarms_outside_attack_pct": [
+     5.46,
+     4.98,
+     0.0,
+     9.1
+    ],
+    "call_loss_pct": [
+     1.46,
+     2.89,
+     0.0,
+     6.62
+    ],
+    "first_detection_after_s": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "packets": [
+     495,
+     0.0,
+     495,
+     495
+    ]
+   },
+   "forge": {
+    "attack_seconds_detected_pct": [
+     100.0,
+     0.0,
+     100.0,
+     100.0
+    ],
+    "alerts_outside_attack": [
+     0.2,
+     0.45,
+     0,
+     1
+    ],
+    "alarms_outside_attack_pct": [
+     2.22,
+     4.96,
+     0.0,
+     11.1
+    ],
+    "call_loss_pct": [
+     3.95,
+     4.98,
+     0.0,
+     9.98
+    ],
+    "first_detection_after_s": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "packets": [
+     5395.4,
+     1.34,
+     5393,
+     5396
+    ]
+   },
+   "rogue": {
+    "attack_seconds_detected_pct": [
+     78.0,
+     2.74,
+     75.0,
+     80.0
+    ],
+    "alerts_outside_attack": [
+     0.4,
+     0.55,
+     0,
+     1
+    ],
+    "alarms_outside_attack_pct": [
+     7.78,
+     3.13,
+     5.9,
+     13.3
+    ],
+    "call_loss_pct": [
+     9.03,
+     4.81,
+     5.15,
+     17.37
+    ],
+    "first_detection_after_s": [
+     1,
+     0.0,
+     1,
+     1
+    ],
+    "packets": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "relay_burned_after_s": [
+     3.54,
+     0.28,
+     3.24,
+     3.9
+    ],
+    "call_loss_during_rogue_pct": [
+     46.56,
+     4.32,
+     41.4,
+     51.5
+    ],
+    "call_loss_after_burn_pct": [
+     4.64,
+     9.38,
+     0.0,
+     21.4
+    ],
+    "voice_back_after_burn_s": [
+     0.01,
+     0.01,
+     0.0,
+     0.02
+    ]
+   },
+   "normal": {
+    "normal_alarm_rate_per_relay_second": [
+     0.05,
+     0.04,
+     0.0,
+     0.12
+    ],
+    "normal_alerts_2_in_a_row": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "normal_relay_seconds": [
+     63.4,
+     2.61,
+     60,
+     66
+    ]
+   }
+  },
+  "E4": {
+   "fixed endpoint, address known": {
+    "probes_sent": [
+     61461.4,
+     33.97,
+     61402,
+     61483
+    ],
+    "probes_that_reached_relay": [
+     2.2,
+     1.79,
+     1,
+     5
+    ],
+    "expected_hits": [
+     1.54,
+     0.0,
+     1.54,
+     1.54
+    ]
+   },
+   "hopping every 1 s": {
+    "probes_sent": [
+     61471.8,
+     14.92,
+     61448,
+     61487
+    ],
+    "probes_that_reached_relay": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "expected_hits": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "E4space": {
+   "fixed endpoint, address known": 39998,
+   "hopping every 1 s": 2621268930
+  },
+  "runtime": [
+   473.84,
+   17.89,
+   460.8,
+   505.1
+  ]
+ },
+ "g4": {
+  "no hopping": {
+   "loss_pct": [
+    0.05,
+    0.11,
+    0.0,
+    0.25
+   ],
+   "rtt_mean_ms": [
+    106.89,
+    5.4,
+    98.27,
+    112.35
+   ],
+   "rtt_p95_ms": [
+    112.42,
+    1.66,
+    110.86,
+    114.84
+   ],
+   "jitter_ms": [
+    84.49,
+    44.1,
+    10.64,
+    126.82
+   ],
+   "worst_freeze_ms": [
+    2145.4,
+    1239.47,
+    2,
+    3023
+   ]
+  },
+  "every 10 s": {
+   "loss_pct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rtt_mean_ms": [
+    110.5,
+    7.0,
+    99.0,
+    115.63
+   ],
+   "rtt_p95_ms": [
+    112.63,
+    1.74,
+    111.49,
+    115.66
+   ],
+   "jitter_ms": [
+    94.92,
+    52.05,
+    10.58,
+    134.5
+   ],
+   "worst_freeze_ms": [
+    2214.2,
+    1342.82,
+    7,
+    3217
+   ]
+  },
+  "every 1 s": {
+   "loss_pct": [
+    0.07,
+    0.16,
+    0.0,
+    0.36
+   ],
+   "rtt_mean_ms": [
+    105.46,
+    6.87,
+    99.41,
+    116.01
+   ],
+   "rtt_p95_ms": [
+    113.24,
+    1.5,
+    111.9,
+    115.54
+   ],
+   "jitter_ms": [
+    72.36,
+    58.17,
+    10.66,
+    137.83
+   ],
+   "worst_freeze_ms": [
+    1787,
+    1648.11,
+    2,
+    3293
+   ]
+  },
+  "every 0.5 s": {
+   "loss_pct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rtt_mean_ms": [
+    106.26,
+    6.93,
+    98.77,
+    113.05
+   ],
+   "rtt_p95_ms": [
+    114.63,
+    5.48,
+    111.08,
+    124.13
+   ],
+   "jitter_ms": [
+    63.28,
+    49.23,
+    10.3,
+    107.45
+   ],
+   "worst_freeze_ms": [
+    1575.4,
+    1514.29,
+    2,
+    3337
+   ]
+  },
+  "E2": {
+   "cover OFF": [
+    0.95,
+    0.04,
+    0.92,
+    1.0
+   ],
+   "cover ON": [
+    0.55,
+    0.03,
+    0.53,
+    0.59
+   ]
+  },
+  "E2rates": {
+   "cover OFF": {
+    "packets_per_s_talking": [
+     53.0,
+     2.87,
+     49.7,
+     57.5
+    ],
+    "packets_per_s_silent": [
+     0.2,
+     0.0,
+     0.2,
+     0.2
+    ]
+   },
+   "cover ON": {
+    "packets_per_s_talking": [
+     52.62,
+     5.41,
+     46.4,
+     58.8
+    ],
+    "packets_per_s_silent": [
+     47.02,
+     5.82,
+     40.4,
+     53.9
+    ]
+   }
+  },
+  "E3": {
+   "flood_stale": {
+    "attack_seconds_detected_pct": [
+     100.0,
+     0.0,
+     100.0,
+     100.0
+    ],
+    "alerts_outside_attack": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "alarms_outside_attack_pct": [
+     6.52,
+     7.68,
+     0.0,
+     18.8
+    ],
+    "call_loss_pct": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "first_detection_after_s": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "packets": [
+     26979.2,
+     2.86,
+     26976,
+     26983
+    ]
+   },
+   "flood_follow": {
+    "attack_seconds_detected_pct": [
+     98.18,
+     4.07,
+     90.9,
+     100.0
+    ],
+    "alerts_outside_attack": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "alarms_outside_attack_pct": [
+     7.64,
+     8.27,
+     0.0,
+     20.0
+    ],
+    "call_loss_pct": [
+     0.89,
+     1.44,
+     0.23,
+     3.46
+    ],
+    "first_detection_after_s": [
+     0.4,
+     0.89,
+     0,
+     2
+    ],
+    "packets": [
+     26926.8,
+     116.17,
+     26719,
+     26981
+    ]
+   },
+   "replay": {
+    "attack_seconds_detected_pct": [
+     100.0,
+     0.0,
+     100.0,
+     100.0
+    ],
+    "alerts_outside_attack": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "alarms_outside_attack_pct": [
+     2.22,
+     4.96,
+     0.0,
+     11.1
+    ],
+    "call_loss_pct": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "first_detection_after_s": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "packets": [
+     490.6,
+     9.84,
+     473,
+     495
+    ]
+   },
+   "forge": {
+    "attack_seconds_detected_pct": [
+     95.96,
+     5.58,
+     88.9,
+     100.0
+    ],
+    "alerts_outside_attack": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "alarms_outside_attack_pct": [
+     11.42,
+     10.62,
+     0.0,
+     22.2
+    ],
+    "call_loss_pct": [
+     0.53,
+     0.64,
+     0.08,
+     1.47
+    ],
+    "first_detection_after_s": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "packets": [
+     5243.4,
+     341.78,
+     4632,
+     5397
+    ]
+   },
+   "rogue": {
+    "attack_seconds_detected_pct": [
+     79.0,
+     2.24,
+     75.0,
+     80.0
+    ],
+    "alerts_outside_attack": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "alarms_outside_attack_pct": [
+     5.1,
+     8.19,
+     0.0,
+     18.8
+    ],
+    "call_loss_pct": [
+     6.23,
+     0.23,
+     6.05,
+     6.52
+    ],
+    "first_detection_after_s": [
+     1,
+     0.0,
+     1,
+     1
+    ],
+    "packets": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "relay_burned_after_s": [
+     3.49,
+     0.29,
+     3.28,
+     3.99
+    ],
+    "call_loss_during_rogue_pct": [
+     46.4,
+     2.64,
+     42.0,
+     48.6
+    ],
+    "call_loss_after_burn_pct": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "voice_back_after_burn_s": [
+     0.01,
+     0.01,
+     0.0,
+     0.02
+    ]
+   },
+   "normal": {
+    "normal_alarm_rate_per_relay_second": [
+     0.04,
+     0.02,
+     0.03,
+     0.07
+    ],
+    "normal_alerts_2_in_a_row": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "normal_relay_seconds": [
+     61.8,
+     2.68,
+     60,
+     66
+    ]
+   }
+  },
+  "E4": {
+   "fixed endpoint, address known": {
+    "probes_sent": [
+     61475.2,
+     9.2,
+     61460,
+     61482
+    ],
+    "probes_that_reached_relay": [
+     1.4,
+     1.67,
+     0,
+     4
+    ],
+    "expected_hits": [
+     1.54,
+     0.0,
+     1.54,
+     1.54
+    ]
+   },
+   "hopping every 1 s": {
+    "probes_sent": [
+     59737.6,
+     2365.44,
+     56583,
+     61481
+    ],
+    "probes_that_reached_relay": [
+     0,
+     0.0,
+     0,
+     0
+    ],
+    "expected_hits": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "E4space": {
+   "fixed endpoint, address known": 39998,
+   "hopping every 1 s": 2621268930
+  },
+  "runtime": [
+   479.96,
+   24.89,
+   446.8,
+   513.6
+  ]
+ }
+}

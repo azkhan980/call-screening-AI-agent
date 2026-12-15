@@ -1,0 +1,162 @@
+{
+  "grace_window_s": 4.0,
+  "E1_hopping_cost": {
+    "no hopping": {
+      "frames": 1208,
+      "lost": 3,
+      "loss_pct": 0.248,
+      "rtt_mean_ms": 105.88,
+      "rtt_p95_ms": 111.22,
+      "jitter_ms": 85.65,
+      "bind_failures": 0,
+      "worst_freeze_ms": 2939
+    },
+    "every 10 s": {
+      "frames": 1152,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "rtt_mean_ms": 99.0,
+      "rtt_p95_ms": 112.48,
+      "jitter_ms": 10.58,
+      "loss_near_hop_pct": 0.0,
+      "bind_failures": 0,
+      "worst_freeze_ms": 7
+    },
+    "every 1 s": {
+      "frames": 1150,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "rtt_mean_ms": 108.61,
+      "rtt_p95_ms": 112.22,
+      "jitter_ms": 109.35,
+      "loss_near_hop_pct": 0.0,
+      "bind_failures": 0,
+      "worst_freeze_ms": 2588
+    },
+    "every 0.5 s": {
+      "frames": 1151,
+      "lost": 0,
+      "loss_pct": 0.0,
+      "rtt_mean_ms": 113.05,
+      "rtt_p95_ms": 124.13,
+      "jitter_ms": 107.45,
+      "loss_near_hop_pct": 0.0,
+      "bind_failures": 0,
+      "worst_freeze_ms": 2553
+    }
+  },
+  "E2_cover_traffic": {
+    "cover OFF": {
+      "talk_vs_silence_accuracy": 0.925,
+      "packet_sizes_seen": [
+        202
+      ],
+      "packets_per_s_talking": 51.8,
+      "packets_per_s_silent": 0.2
+    },
+    "cover ON": {
+      "talk_vs_silence_accuracy": 0.53,
+      "packet_sizes_seen": [
+        202
+      ],
+      "packets_per_s_talking": 50.0,
+      "packets_per_s_silent": 49.4
+    }
+  },
+  "E3_attacks": {
+    "normal_alarm_rate_per_relay_second": 0.0303,
+    "normal_alerts_2_in_a_row": 0,
+    "normal_relay_seconds": 66,
+    "flood_stale": {
+      "attacker_packets_sent": 26976,
+      "attack_seconds_detected_pct": 100.0,
+      "alarms_outside_attack_pct": 18.8,
+      "alerts_outside_attack": 0,
+      "first_detection_after_s": 0,
+      "detector_reason": [
+        "junk without a valid ticket (flood / scan)"
+      ],
+      "call_loss_pct": 0.0,
+      "seconds_the_flood_hit_a_live_endpoint": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "flood_follow": {
+      "attacker_packets_sent": 26978,
+      "attack_seconds_detected_pct": 100.0,
+      "alarms_outside_attack_pct": 9.1,
+      "alerts_outside_attack": 0,
+      "first_detection_after_s": 2,
+      "detector_reason": [
+        "junk without a valid ticket (flood / scan)"
+      ],
+      "call_loss_pct": 3.459
+    },
+    "replay": {
+      "attacker_packets_sent": 495,
+      "attack_seconds_detected_pct": 100.0,
+      "alarms_outside_attack_pct": 0.0,
+      "alerts_outside_attack": 0,
+      "first_detection_after_s": 0,
+      "detector_reason": [
+        "replayed packets"
+      ],
+      "call_loss_pct": 0.0
+    },
+    "forge": {
+      "attacker_packets_sent": 4632,
+      "attack_seconds_detected_pct": 88.9,
+      "alarms_outside_attack_pct": 18.2,
+      "alerts_outside_attack": 0,
+      "first_detection_after_s": 0,
+      "detector_reason": [
+        "forged packets (valid ticket, failed decryption)",
+        "traffic disappearing inside this relay"
+      ],
+      "call_loss_pct": 1.473
+    },
+    "rogue": {
+      "attacker_packets_sent": null,
+      "attack_seconds_detected_pct": 80.0,
+      "alarms_outside_attack_pct": 6.7,
+      "alerts_outside_attack": 0,
+      "first_detection_after_s": 1,
+      "detector_reason": [
+        "traffic disappearing inside this relay"
+      ],
+      "call_loss_pct": 6.063,
+      "relay_burned_after_s": 3.29,
+      "call_loss_during_rogue_pct": 48.2,
+      "call_loss_after_burn_pct": 0.0,
+      "voice_back_after_burn_s": 0.0
+    }
+  },
+  "E4_scanning": {
+    "fixed endpoint, address known": {
+      "probes_sent": 61473,
+      "probes_that_reached_relay": 0,
+      "endpoint_space": 39998,
+      "live_endpoints": 1,
+      "expected_hits": 1.536902
+    },
+    "hopping every 1 s": {
+      "probes_sent": 61354,
+      "probes_that_reached_relay": 0,
+      "endpoint_space": 2621268930,
+      "live_endpoints": 9,
+      "expected_hits": 0.000211
+    }
+  },
+  "notes": [
+    "Lab on one machine: nodes are separate processes on 127.0.0.0/8 addresses; relays add 15 ms (sd 3 ms) per hop to imitate internet links.",
+    "Endpoint space per relay: 65,535 addresses x 40,000 ports. Real IPv6 relays would have a /64 (1.8e19 addresses).",
+    "Key rotation: ChaCha20-Poly1305, hash ratchet every 10 s (forward secrecy, not post-compromise security).",
+    "Attackers sit on the phone->relay-1 link (wire-tap), except the blind scanner."
+  ],
+  "ports_reserved_by_system": 2,
+  "runtime_s": 484.1
+}

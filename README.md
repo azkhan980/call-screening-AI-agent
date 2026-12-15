@@ -23,10 +23,10 @@ Each folder has its own README with setup steps.
 |---|---|
 | Scam classifier on unseen templates | macro-F1 0.78, scam recall 0.87 |
 | Caller anomaly model | ROC AUC 0.997 (Isolation Forest: 0.812) |
-| Red-team test, 22 manipulation attempts | 0 connected, 0 canary or number leaks |
-| Genuine callers in the same test | 8 of 8 connected |
+| Red-team test, 22 manipulation attempts, repeated 5 times | 0 of 110 connected, 0 canary or number leaks |
+| Genuine callers in the same test | 40 of 40 connected |
 | Real call over Tailscale + TLS + SRTP | screened, phone rang, two-way audio |
-| Voice loss with hopping every 1 s / 0.5 s | 0.25% / 0% |
+| Voice loss with hopping every 1 s / 0.5 s (5 runs each) | 7.6% / 7.7% with a 2-second window; 0.07% / 0% with a 4-second window |
 | Floods, replays, forged packets | flagged in every attack second |
 | Relay secretly dropping 30% of traffic | caught after 1 s, replaced after 3.3 s |
 | Blind scanning of a hopping relay (61,477 probes) | 0 hits |
