@@ -1,0 +1,18 @@
+# Blocks any address that keeps failing to log in to the exchange.
+# 5 failures within 10 minutes -> blocked from ALL ports for 1 hour.
+[asterisk]
+enabled  = true
+backend  = auto
+logpath  = /var/log/asterisk/messages.log
+port     = 5060,5061
+maxretry = 5
+findtime = 10m
+bantime  = 1h
+banaction = iptables-allports
+# never block this laptop itself
+ignoreip = 127.0.0.1/8 ::1
+
+# Ubuntu's default SSH rule needs systemd's journal and makes ALL rules fail to load
+# without it. This laptop runs no SSH server, so it is switched off.
+[sshd]
+enabled = false

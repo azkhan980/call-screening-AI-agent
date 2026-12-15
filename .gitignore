@@ -1,0 +1,25 @@
+# Secrets and private files: these must never be uploaded
+secrets.env
+*.key
+canary.txt
+accounts.txt
+*.pem
+*.crt
+
+# Private call data
+phase2_voice_agent/calls/
+*.wav.enc
+*.json.enc
+*.sqlite
+*.db
+
+# Generated models and caches
+*.joblib
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS files
+Thumbs.db
+.DS_Store

@@ -1,0 +1,26 @@
+YOUR PRIVATE PHONE EXCHANGE - ACCOUNT DETAILS  (SAMPLE FILE)
+This is an example only. The real accounts.txt is created by
+3_setup_exchange.bat with random passwords, and it is never uploaded.
+
+Laptop address on your Wi-Fi: 192.168.1.50
+
+1) LINPHONE on your Android phone  (this is YOU, approved calls ring here)
+   Username : owner
+   Password : SAMPLE-owner-password-0000
+   Domain   : 192.168.1.50
+   Transport: UDP
+
+2) MICROSIP on the laptop  (this plays the PERSON CALLING you)
+   Username : caller
+   Password : SAMPLE-caller-password-0000
+   Domain   : 127.0.0.1
+   Transport: UDP
+
+After Phase 4A (secure mode) the phone uses:
+   Domain   : private-exchange.your-tailnet.ts.net
+   Transport: TLS, port 5061, media encryption SRTP
+
+How to test
+   In MicroSIP dial 1000          -> a call from an unknown local number
+   In MicroSIP dial 03001234567   -> pretend that number is calling
+   In Linphone dial 100           -> echo test (you hear yourself)

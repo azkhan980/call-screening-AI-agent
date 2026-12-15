@@ -1,0 +1,5 @@
+requests>=2.31
+sounddevice>=0.4.6
+miniaudio>=1.59
+edge-tts>=6.1
+cryptography>=41

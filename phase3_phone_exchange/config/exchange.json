@@ -1,0 +1,16 @@
+{
+  "agi_host": "127.0.0.1",
+  "agi_port": 4573,
+  "owner_ring_seconds": 25,
+  "listen_silence_seconds": 3,
+  "listen_max_seconds": 15,
+  "message_max_seconds": 40,
+  "ring_label_max_chars": 40,
+  "owner_dial": "PJSIP/owner",
+  "_notes": [
+    "owner_dial: where approved calls ring. PJSIP/owner is Linphone on your phone.",
+    "owner_ring_seconds: how long your phone rings before the agent takes a message instead.",
+    "listen_silence_seconds: the agent stops listening after this many seconds of quiet (whole seconds; Asterisk limit).",
+    "ring_label_max_chars: the caller summary shown on your phone's ring screen is cut to this length."
+  ]
+}

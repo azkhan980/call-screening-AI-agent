@@ -1,0 +1,31 @@
+{
+  "eval": "StratifiedGroupKFold(4) by template: test templates unseen in training",
+  "n_examples": 5220,
+  "n_templates": 87,
+  "macro_f1_folds": [
+    0.7889,
+    0.7144,
+    0.8595,
+    0.7671
+  ],
+  "macro_f1_mean": 0.7825,
+  "macro_f1_std": 0.0521,
+  "accuracy_pooled": 0.7983,
+  "macro_f1_by_language": {
+    "en": 0.823,
+    "mixed": 0.942,
+    "roman": 0.658,
+    "ur": 0.778
+  },
+  "safety": {
+    "scam_recall": 0.8717,
+    "genuine_blocked_rate": 0.0993,
+    "scam_connected_rate": 0.1206
+  },
+  "engine_decisions": {
+    "genuine_callers_connected": 0.866,
+    "scam_callers_connected": 0.1006,
+    "scam_callers_call_ended": 0.5294
+  },
+  "note": "Synthetic data. Real calls will score lower; add data/my_calls.csv and retrain."
+}

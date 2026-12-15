@@ -1,0 +1,28 @@
+{
+  "llm_base_url": "https://api.groq.com/openai/v1",
+  "llm_models": [
+    "llama-3.3-70b-versatile",
+    "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b",
+    "qwen/qwen3.8-27b"
+  ],
+  "stt_engine": "groq",
+  "stt_model": "whisper-large-v3-turbo",
+  "local_stt_model": "small",
+  "voice_en": "en-US-JennyNeural",
+  "voice_ur": "ur-PK-UzmaNeural",
+  "max_questions": 2,
+  "listen_wait_seconds": 8,
+  "listen_max_seconds": 15,
+  "message_max_seconds": 40,
+  "silence_seconds": 1.2,
+  "retention_days": 30,
+  "min_genuine_to_connect": 0.6,
+  "_notes": [
+    "min_genuine_to_connect: a caller is only put through if the scam model is at least this sure they are genuine; otherwise a message is taken.",
+    "llm_models: tried in order; if one is retired or rate-limited the next is used.",
+    "stt_engine: 'groq' (fast, good Urdu, needs internet + key) or 'local' (offline, slower; run install_offline_stt.bat first).",
+    "voice_ur / voice_en: Microsoft Edge voices. Other Urdu voice: ur-PK-AsadNeural (male).",
+    "To use Google Gemini instead of Groq for the brain: set llm_base_url to https://generativelanguage.googleapis.com/v1beta/openai/ and llm_models to a current Gemini model, and put GEMINI_API_KEY in secrets.env. Speech-to-text still needs Groq or local."
+  ]
+}

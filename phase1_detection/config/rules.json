@@ -1,0 +1,22 @@
+{
+  "whitelist": [
+    "03000000001"
+  ],
+  "blacklist": [
+    "03009999999"
+  ],
+  "scam_end_call_threshold": 0.80,
+  "scam_suspicious_threshold": 0.40,
+  "rate_limit_calls_per_hour": 5,
+  "urgent_words": [
+    "emergency", "urgent", "hospital", "accident", "jaldi", "foran", "fauran",
+    "tabiyat", "zaroori", "فوراً", "جلدی", "ہسپتال", "طبیعت", "ضروری"
+  ],
+  "_notes": [
+    "whitelist: numbers that always get through (family, close friends). Use 03xxxxxxxxx format.",
+    "blacklist: numbers that are always rejected.",
+    "scam_end_call_threshold: scam probability at or above this ends the call after taking a message.",
+    "scam_suspicious_threshold: scam probability at or above this is never connected, only a message is taken.",
+    "rate_limit_calls_per_hour: more calls than this from one number in an hour are rejected."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "isolation_forest": {
+    "roc_auc": 0.8123,
+    "average_precision": 0.4739,
+    "caught_at_5pct_threshold": 0.14,
+    "false_alarm_at_5pct_threshold": 0.047
+  },
+  "tail_model_ecod": {
+    "roc_auc": 0.9973,
+    "average_precision": 0.989,
+    "caught_at_5pct_threshold": 1.0,
+    "false_alarm_at_5pct_threshold": 0.049
+  },
+  "chosen": "tail_model_ecod",
+  "note": "Simulated call metadata. Retrain on real call logs from Phase 3."
+}

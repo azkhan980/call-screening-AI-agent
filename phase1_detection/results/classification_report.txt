@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+     genuine      0.739     0.883     0.805      1500
+        scam      0.780     0.872     0.823      1800
+        spam      0.924     0.478     0.630      1020
+wrong_number      0.884     0.872     0.878       900
+
+    accuracy                          0.798      5220
+   macro avg      0.832     0.776     0.784      5220
+weighted avg      0.814     0.798     0.790      5220

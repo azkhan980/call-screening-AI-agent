@@ -1,0 +1,5 @@
+config/secrets.env
+config/secret.key
+config/canary.txt
+calls/
+results/message_*.wav
