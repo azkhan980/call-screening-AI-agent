@@ -1,4 +1,4 @@
-# AI Call Screener with a Private Phone Network
+# Securing an AI Voice Agent for Call Screening: Prompt-Injection Defence, Encrypted Delivery and Per-Second Moving Target Defence
 
 An AI assistant that answers your calls first. It asks the caller for a name and a reason, screens out scams, spam and wrong numbers, and rings your phone only when the call looks genuine. Approved calls reach your Android phone over an encrypted private network, so the Wi-Fi you are on can't see the call. A separate lab tests per-second IP and port hopping for the voice path.
 
